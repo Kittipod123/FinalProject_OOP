@@ -10,6 +10,7 @@ SpriteAtlasAsset:
   serializedVersion: 2
   m_MasterAtlas: {fileID: 0}
   m_ImporterData:
-    packables: []
+    packables:
+    - {fileID: 2800000, guid: 69072171e2dcc5f489e57b09ff6b51b5, type: 3}
   m_IsVariant: 0
   m_ScriptablePacker: {fileID: 0}

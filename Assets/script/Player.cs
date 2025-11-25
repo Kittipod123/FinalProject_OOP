@@ -27,7 +27,7 @@ public class Player : MonoBehaviour
     {
         float inputx = Input.GetAxisRaw("Horizontal"); //input X-Yเพราะเป็นแกนXกับYของการเคลื่อนที่
         float inputy = Input.GetAxisRaw("Vertical"); //เป็นflaotเพราะเนื่องจากตอนกดเดินUnityจะค่อยๆนับเช่น0.1ทำให้ต้องใช้float
-        playerMove = new Vector2(inputx, inputy).normalized;
+        playerMove = new Vector2(inputx, inputy).normalized*movespeed;
 
 
         animator.SetFloat("MoveX", inputx);

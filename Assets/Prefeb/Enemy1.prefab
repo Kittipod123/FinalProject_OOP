@@ -16,7 +16,7 @@ GameObject:
   - component: {fileID: 946809952210633686}
   m_Layer: 7
   m_Name: Enemy1
-  m_TagString: Untagged
+  m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -152,8 +152,8 @@ CapsuleCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0.59375}
-  m_Size: {x: 1.39, y: 0.84}
+  m_Offset: {x: 0, y: -0.05}
+  m_Size: {x: 1.27, y: 0.84}
   m_Direction: 1
 --- !u!114 &1651709242925411455
 MonoBehaviour:
@@ -169,6 +169,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   spriteRenderer: {fileID: 7842122193897591666}
   rb: {fileID: 633378886364625936}
+  destroyEffect: {fileID: 2234980198041618478, guid: 0fe8e442b7464de479804b1495122aa9, type: 3}
   moveSpeed: 3.5
 --- !u!95 &946809952210633686
 Animator:

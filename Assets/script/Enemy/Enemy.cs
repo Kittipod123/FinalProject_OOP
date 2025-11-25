@@ -6,6 +6,7 @@ public abstract class Enemy: MonoBehaviour
 
     [SerializeField] private SpriteRenderer spriteRenderer;
     [SerializeField] private Rigidbody2D rb;
+    [SerializeField] private GameObject destroyEffect;
     private Vector3 direction;
     public abstract float movespeed { get; set; }
     void FixedUpdate()
@@ -22,11 +23,14 @@ public abstract class Enemy: MonoBehaviour
         rb.velocity = new Vector2 (direction.x, direction.y);
     }
 
-    void onCollistionStay2D(Collision2D collision)
+    void OnCollisionStay2D(Collision2D collision)
     {
         if (collision.gameObject.CompareTag("Player"))
         {
             Destroy(gameObject);
+            Instantiate(destroyEffect,transform.position,transform.rotation);
+           
+
         }
     }
 }
