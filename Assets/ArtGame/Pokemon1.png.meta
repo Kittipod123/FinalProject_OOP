@@ -1,0 +1,767 @@
+fileFormatVersion: 2
+guid: 708d8985aa614d64198b58ed2b71aa79
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5293059601281036768
+    second: Pokemon1_0
+  - first:
+      213: 8335790689228777449
+    second: Pokemon1_1
+  - first:
+      213: -5798785430580471529
+    second: Pokemon1_2
+  - first:
+      213: -6513248296022118175
+    second: Pokemon1_3
+  - first:
+      213: 3739967147805942267
+    second: Pokemon1_4
+  - first:
+      213: 8692100446807260095
+    second: Pokemon1_5
+  - first:
+      213: -4421149257436549912
+    second: Pokemon1_6
+  - first:
+      213: -4650604118389703903
+    second: Pokemon1_7
+  - first:
+      213: 8155997251670743529
+    second: Pokemon1_8
+  - first:
+      213: 3375020149552814450
+    second: Pokemon1_9
+  - first:
+      213: 7241568158138565098
+    second: Pokemon1_10
+  - first:
+      213: -3642847134181449023
+    second: Pokemon1_11
+  - first:
+      213: 3598072625685266334
+    second: Pokemon1_12
+  - first:
+      213: -3236471589743086311
+    second: Pokemon1_13
+  - first:
+      213: 672639250566420141
+    second: Pokemon1_14
+  - first:
+      213: 5860159580808196635
+    second: Pokemon1_15
+  - first:
+      213: -8303317230254251171
+    second: Pokemon1_16
+  - first:
+      213: -5687929469925120292
+    second: Pokemon1_17
+  - first:
+      213: 7302020921275063421
+    second: Pokemon1_18
+  - first:
+      213: 737037050976422150
+    second: Pokemon1_19
+  - first:
+      213: -4620296553930507153
+    second: Pokemon1_20
+  - first:
+      213: 6224642028505683347
+    second: Pokemon1_21
+  - first:
+      213: 4882784234338410914
+    second: Pokemon1_22
+  - first:
+      213: 6281895039532065038
+    second: Pokemon1_23
+  - first:
+      213: 941924022194991467
+    second: Pokemon1_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Pokemon1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 368
+        width: 75
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02e4ca226564b86b0800000000000000
+      internalID: -5293059601281036768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pokemon1_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 294
+        width: 74
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e76d79877daea370800000000000000
+      internalID: 8335790689228777449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pokemon1_2
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 368
+        width: 75
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7195a89cf53968fa0800000000000000
+      internalID: -5798785430580471529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pokemon1_3
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 368
+        width: 75
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e0fea5fe2b4c95a0800000000000000
+      internalID: -6513248296022118175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pokemon1_4
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 368
+        width: 75
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf1aa944e4807e330800000000000000
+      internalID: 3739967147805942267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pokemon1_5
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 368
+        width: 75
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbbf5fbbd4b80a870800000000000000
+      internalID: 8692100446807260095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pokemon1_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 219
+        width: 76
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ec2383bc2ce4a2c0800000000000000
+      internalID: -4421149257436549912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pokemon1_7
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 226
+        width: 77
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12bb96cb13cb57fb0800000000000000
+      internalID: -4650604118389703903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pokemon1_8
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 222
+        width: 76
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e995eeb94cef2170800000000000000
+      internalID: 8155997251670743529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pokemon1_9
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 222
+        width: 76
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27991e3c1fa76de20800000000000000
+      internalID: 3375020149552814450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pokemon1_10
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 227
+        width: 77
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae101a25fd73f7460800000000000000
+      internalID: 7241568158138565098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pokemon1_11
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 219
+        width: 76
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c2a01405d1027dc0800000000000000
+      internalID: -3642847134181449023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pokemon1_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 146
+        width: 72
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9ff60a5dfbeee130800000000000000
+      internalID: 3598072625685266334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pokemon1_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 73
+        width: 65
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91538b79c3eb513d0800000000000000
+      internalID: -3236471589743086311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pokemon1_14
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 73
+        width: 65
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da61ff7a5d1b55900800000000000000
+      internalID: 672639250566420141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pokemon1_15
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 145
+        width: 75
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b12bc2d1718735150800000000000000
+      internalID: 5860159580808196635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pokemon1_16
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 73
+        width: 65
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d53a051d8f0b4cc80800000000000000
+      internalID: -8303317230254251171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pokemon1_17
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 145
+        width: 77
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd623a5784a6011b0800000000000000
+      internalID: -5687929469925120292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pokemon1_18
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 73
+        width: 71
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7c1213175df55560800000000000000
+      internalID: 7302020921275063421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pokemon1_19
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 145
+        width: 80
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60940c9fa4b7a3a00800000000000000
+      internalID: 737037050976422150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pokemon1_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 73
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6cb20a73c861efb0800000000000000
+      internalID: -4620296553930507153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pokemon1_21
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 0
+        width: 63
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3955c0302fe526650800000000000000
+      internalID: 6224642028505683347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pokemon1_22
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 0
+        width: 76
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a16e9a146223c340800000000000000
+      internalID: 4882784234338410914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pokemon1_23
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 73
+        width: 77
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e01e89b6146cd2750800000000000000
+      internalID: 6281895039532065038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pokemon1_24
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 0
+        width: 76
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b61f65c58e2621d00800000000000000
+      internalID: 941924022194991467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Pokemon1_0: -5293059601281036768
+      Pokemon1_1: 8335790689228777449
+      Pokemon1_10: 7241568158138565098
+      Pokemon1_11: -3642847134181449023
+      Pokemon1_12: 3598072625685266334
+      Pokemon1_13: -3236471589743086311
+      Pokemon1_14: 672639250566420141
+      Pokemon1_15: 5860159580808196635
+      Pokemon1_16: -8303317230254251171
+      Pokemon1_17: -5687929469925120292
+      Pokemon1_18: 7302020921275063421
+      Pokemon1_19: 737037050976422150
+      Pokemon1_2: -5798785430580471529
+      Pokemon1_20: -4620296553930507153
+      Pokemon1_21: 6224642028505683347
+      Pokemon1_22: 4882784234338410914
+      Pokemon1_23: 6281895039532065038
+      Pokemon1_24: 941924022194991467
+      Pokemon1_3: -6513248296022118175
+      Pokemon1_4: 3739967147805942267
+      Pokemon1_5: 8692100446807260095
+      Pokemon1_6: -4421149257436549912
+      Pokemon1_7: -4650604118389703903
+      Pokemon1_8: 8155997251670743529
+      Pokemon1_9: 3375020149552814450
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
