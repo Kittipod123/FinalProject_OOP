@@ -11,14 +11,35 @@ public class Player : MonoBehaviour
     public Vector3 playerMove;
 
 
-
-    void Awake() 
+  
+    void Awake()
     {
         if (Instance != null && Instance != this)
             Destroy(this);
         else
         {
             Instance = this;
+        }
+    }
+    float playerMaxHealth = 100f;
+    float playerHealth = 100f;
+
+    public  float PlayerMaxHealth { get => playerMaxHealth; set => playerMaxHealth = value; }
+    public float PlayerHealth { get => playerHealth; set => playerHealth = value; }
+    
+
+
+    void Start()
+    {
+        PlayerHealth = PlayerMaxHealth;
+    }
+
+    public void TakeDamage(float Damage)
+    {
+        PlayerHealth -= Damage;
+        if (PlayerHealth <= 0)
+        {
+            gameObject.SetActive(false);
         }
     }
 

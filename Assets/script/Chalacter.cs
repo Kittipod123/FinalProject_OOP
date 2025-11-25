@@ -1,16 +1,29 @@
 using UnityEngine;
 
-public class Chalacter : MonoBehaviour
+public abstract class Chalacter : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
+
+  /*  public virtual float PlayerMaxHealth { get; set; }
+    public virtual float PlayerHealth { get; set; }
+
+    
     void Start()
     {
-        
+        PlayerHealth = PlayerMaxHealth;
     }
 
-    // Update is called once per frame
-    void Update()
+    public void TakeDamage(float Damage)
     {
-        
-    }
+        PlayerHealth -= Damage;
+         if (PlayerHealth <= 0)
+        {
+            gameObject.SetActive(false);
+        }
+    }*/
+
+    
+
+
+
+
 }
