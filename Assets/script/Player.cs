@@ -2,10 +2,25 @@ using UnityEngine;
 
 public class Player : MonoBehaviour
 {
+    public static Player Instance;
+
+
     [SerializeField]private Rigidbody2D rb;
     [SerializeField]private Animator animator;
     [SerializeField]private  float movespeed;
     public Vector3 playerMove;
+
+
+
+    void Awake() 
+    {
+        if (Instance != null && Instance != this)
+            Destroy(this);
+        else
+        {
+            Instance = this;
+        }
+    }
 
     // Update is called once per frame
     void Update()
