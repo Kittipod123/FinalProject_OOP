@@ -4,17 +4,16 @@ using static UnityEngine.RuleTile.TilingRuleOutput;
 
 public abstract class Enemy: MonoBehaviour  
 {
-    public Player Player;
     public static Player Instance;
     [SerializeField] private SpriteRenderer spriteRenderer;
     [SerializeField] private Rigidbody2D rb;
     [SerializeField] private GameObject destroyEffect;
     private Vector3 direction;
     public bool IsAlive;
-    public virtual float movespeed { get; set; }
-    public virtual float Damage { get; set; }
-    public virtual float Health { get; set; }
-    public virtual float Scorce { get; set; }
+    public abstract float movespeed { get; set; }
+    public abstract float Damage { get; set; }
+    public abstract float Health { get; set; }
+    public abstract float Scorce { get; set; }
 
     
     void FixedUpdate()
@@ -37,7 +36,23 @@ public abstract class Enemy: MonoBehaviour
         {
             rb.velocity = Vector2.zero;
         }
-       
+        Dead();
+
+    }
+    void Dead()
+    {
+        if (Health <= 0)
+        {
+            IsAlive = false;
+            if (IsAlive == false)
+            {
+                Player.Instance.score += Scorce;
+                TextScorce.Instance.AddPoint();
+                Destroy(gameObject);
+                Instantiate(destroyEffect, transform.position, transform.rotation);
+            }
+
+        }
     }
 
     void OnCollisionStay2D(Collision2D collision)
@@ -56,5 +71,6 @@ public abstract class Enemy: MonoBehaviour
 
         }
     }
-   
+
+
 }

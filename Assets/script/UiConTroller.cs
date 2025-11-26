@@ -10,7 +10,7 @@ public class UiConTroller : MonoBehaviour
 
     private void Start()
     {
-        healthBarSlider.maxValue = player.PlayerHealth;
+        healthBarSlider.maxValue = player.PlayerMaxHealth;
         healthBarSlider.value = player.PlayerHealth;
 
     }

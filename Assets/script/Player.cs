@@ -1,5 +1,6 @@
 using JetBrains.Annotations;
 using UnityEngine;
+using UnityEngine.Splines;
 
 public class Player : MonoBehaviour
 {
@@ -9,13 +10,22 @@ public class Player : MonoBehaviour
     [SerializeField]private Rigidbody2D rb;
     [SerializeField]private Animator animator;
     private  int movespeed =3 ;
+    float playerMaxHealth = 100.0f;
+    float playerHealth = 100.0f;
+    float playerRange = 5f;
+    float damage = 30.0f;
     public Vector3 playerMove;
     public float score;
     public GameObject attackPoint;
     public float raduis;
     public LayerMask enimes;
 
-  
+    public  float PlayerMaxHealth { get => playerMaxHealth; set => playerMaxHealth = value; }
+    public  float PlayerHealth { get => playerHealth; set => playerHealth = value; }
+
+
+
+
     void Awake()
     {
         if (Instance != null && Instance != this)
@@ -25,23 +35,21 @@ public class Player : MonoBehaviour
             Instance = this;
         }
     }
-    float playerMaxHealth = 100f;
-    float playerHealth = 100f;
+    
 
-    public  float PlayerMaxHealth { get => playerMaxHealth; set => playerMaxHealth = value; }
-    public float PlayerHealth { get => playerHealth; set => playerHealth = value; }
+    
     
 
 
     void Start()
     {
-        PlayerHealth = PlayerMaxHealth;
+       playerHealth = playerMaxHealth;
     }
 
     public void TakeDamage(float Damage)
     {
-        PlayerHealth -= Damage;
-        if (PlayerHealth <= 0)
+        playerHealth -= Damage;
+        if (playerHealth <= 0)
         {
             gameObject.SetActive(false);
         }
@@ -86,11 +94,17 @@ public class Player : MonoBehaviour
 
     public void Attack()
     {
-        Collider2D[] enemy = Physics2D.OverlapCircleAll(attackPoint.transform.position, enimes);
+        Collider2D[] enemy = Physics2D.OverlapCircleAll(attackPoint.transform.position, playerRange, enimes);
 
         foreach (Collider2D enemyGameObject in enemy)
         {
-            Debug.Log("Hit enemy");
+            Enemy X = enemyGameObject.GetComponentInParent<Enemy>();
+            if (X != null)
+            {
+                X.Health -= damage;
+                Debug.Log("Enemy HP: " + X.Health);
+
+            }
         }
     }
 
@@ -98,4 +112,5 @@ public class Player : MonoBehaviour
     {
         Gizmos.DrawWireSphere(attackPoint.transform.position, raduis);
     }
+   
 }
