@@ -1,3 +1,4 @@
+using JetBrains.Annotations;
 using UnityEngine;
 
 public class Player : MonoBehaviour
@@ -10,6 +11,9 @@ public class Player : MonoBehaviour
     private  int movespeed =3 ;
     public Vector3 playerMove;
     public float score;
+    public GameObject attackPoint;
+    public float raduis;
+    public LayerMask enimes;
 
   
     void Awake()
@@ -64,9 +68,34 @@ public class Player : MonoBehaviour
             animator.SetBool("Move", true);
 
         }
+
+        if (Input.GetMouseButtonDown(0))
+        {
+            animator.SetBool("IsAttack",true);
+        }
+        
+    }
+    private void endAttack()
+    {
+        animator.SetBool("IsAttack", false);
     }
     private void FixedUpdate()
     {
         rb.velocity = new Vector2(playerMove.x * movespeed, playerMove.y * movespeed );
+    }
+
+    public void Attack()
+    {
+        Collider2D[] enemy = Physics2D.OverlapCircleAll(attackPoint.transform.position, enimes);
+
+        foreach (Collider2D enemyGameObject in enemy)
+        {
+            Debug.Log("Hit enemy");
+        }
+    }
+
+    public void OnDrawGizmos()
+    {
+        Gizmos.DrawWireSphere(attackPoint.transform.position, raduis);
     }
 }
