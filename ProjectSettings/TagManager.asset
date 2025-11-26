@@ -51,5 +51,8 @@ TagManager:
   - name: Forceground
     uniqueID: 2711431953
     locked: 0
+  - name: UI
+    uniqueID: 3144746389
+    locked: 0
   m_RenderingLayers:
   - Default

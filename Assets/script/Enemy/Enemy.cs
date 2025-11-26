@@ -1,15 +1,21 @@
+using UnityEditor;
 using UnityEngine;
 using static UnityEngine.RuleTile.TilingRuleOutput;
 
 public abstract class Enemy: MonoBehaviour  
 {
-    public static Chalacter Instance;
+    public Player Player;
+    public static Player Instance;
     [SerializeField] private SpriteRenderer spriteRenderer;
     [SerializeField] private Rigidbody2D rb;
     [SerializeField] private GameObject destroyEffect;
     private Vector3 direction;
+    public bool IsAlive;
     public virtual float movespeed { get; set; }
     public virtual float Damage { get; set; }
+    public virtual float Health { get; set; }
+    public virtual float Scorce { get; set; }
+
     
     void FixedUpdate()
     {
@@ -38,11 +44,17 @@ public abstract class Enemy: MonoBehaviour
     {
         if (collision.gameObject.CompareTag("Player"))
         {
+            IsAlive = false
+                ; if (IsAlive == false)
+            {
+                Player.Instance.score += Scorce;
+                TextScorce.Instance.AddPoint();
+            }
             Player.Instance.TakeDamage(Damage);
             Destroy(gameObject);
             Instantiate(destroyEffect,transform.position,transform.rotation);
-           
 
         }
     }
+   
 }

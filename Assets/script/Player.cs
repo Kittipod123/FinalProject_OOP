@@ -7,9 +7,9 @@ public class Player : MonoBehaviour
 
     [SerializeField]private Rigidbody2D rb;
     [SerializeField]private Animator animator;
-    [SerializeField]private  float movespeed;
+    private  int movespeed =3 ;
     public Vector3 playerMove;
-
+    public float score;
 
   
     void Awake()
@@ -67,6 +67,6 @@ public class Player : MonoBehaviour
     }
     private void FixedUpdate()
     {
-        rb.velocity = new Vector2(playerMove.x * movespeed, playerMove.y * movespeed * Time.deltaTime).normalized;
+        rb.velocity = new Vector2(playerMove.x * movespeed, playerMove.y * movespeed );
     }
 }
