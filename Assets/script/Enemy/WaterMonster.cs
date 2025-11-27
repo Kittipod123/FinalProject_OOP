@@ -10,7 +10,7 @@ public class WaterMonster : Enemy
     public override float movespeed { get => moveSpeed; set => moveSpeed = value; }
 
 
-    float health = 70f;
+    float health = 85f;
     public override float Health { get => health; set => health = value; }
 
     float scorce = 4f;

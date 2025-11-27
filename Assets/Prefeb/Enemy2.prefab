@@ -128,7 +128,8 @@ MonoBehaviour:
   spriteRenderer: {fileID: 9024678934277738156}
   rb: {fileID: 7106447161351075675}
   destroyEffect: {fileID: 2234980198041618478, guid: 0fe8e442b7464de479804b1495122aa9, type: 3}
-  moveSpeed: 6.6
+  IsAlive: 0
+  Hasheal: 1
 --- !u!50 &7106447161351075675
 Rigidbody2D:
   serializedVersion: 4

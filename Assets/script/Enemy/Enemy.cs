@@ -39,7 +39,7 @@ public abstract class Enemy: MonoBehaviour
         Dead();
 
     }
-    void Dead()
+    public virtual void Dead()
     {
         if (Health <= 0)
         {
@@ -50,8 +50,8 @@ public abstract class Enemy: MonoBehaviour
                 TextScorce.Instance.AddPoint();
                 Destroy(gameObject);
                 Instantiate(destroyEffect, transform.position, transform.rotation);
-            }
 
+            }
         }
     }
 

@@ -13,7 +13,7 @@ public class Player : MonoBehaviour
     float playerMaxHealth = 100.0f;
     float playerHealth = 100.0f;
     float playerRange = 5f;
-    float damage = 30.0f;
+    float damage = 35.0f;
     public Vector3 playerMove;
     public float score;
     public GameObject attackPoint;

@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.Splines;
+using static UnityEngine.RuleTile.TilingRuleOutput;
 
 public class Ghost : Enemy
 {
@@ -17,6 +18,6 @@ public class Ghost : Enemy
 
     float scorce = 2f;
     public override float Scorce { get => scorce; set => scorce = value; }
+   
 
-    
 }
