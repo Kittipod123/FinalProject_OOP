@@ -14,13 +14,13 @@ public class TextScorce : MonoBehaviour
     public Player player;
     void Start()
     {
-        scorceText.text = player.score .ToString ()+"POINTS";
+        scorceText.text = "POINTS:" + player.score .ToString ();
     }
 
     // Update is called once per frame
    public void AddPoint()
     {
-        scorceText.text = player.score.ToString() + "POINTS";
+        scorceText.text = "POINTS:" + player.score.ToString() ;
 
     }
 }

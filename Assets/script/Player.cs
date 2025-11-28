@@ -52,6 +52,7 @@ public class Player : MonoBehaviour
         if (playerHealth <= 0)
         {
             gameObject.SetActive(false);
+            GameManager.instance.GameOverr();
         }
     }
 

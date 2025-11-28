@@ -6,7 +6,7 @@ public class UiConTroller : MonoBehaviour
 {
 
     public Slider healthBarSlider;
-    public Player player; 
+    public Player player;
 
     private void Start()
     {
