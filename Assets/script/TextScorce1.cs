@@ -14,7 +14,15 @@ public class TextScorce1 : MonoBehaviour
     public Player player;
     void Start()
     {
-        scorceText.text = "Congerat U get point:" + player.score.ToString();
+
+        if (player.score <= 200)
+        {
+            scorceText.text = "Faill";
+        }
+        else
+        {
+            scorceText.text = "Congerat U get point:" + player.score.ToString();
+        }
     }
 
 
